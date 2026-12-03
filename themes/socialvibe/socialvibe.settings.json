@@ -1,0 +1,60 @@
+{
+  "name": "socialvibe",
+  "like": "neutral",
+  "mode": "both",
+  "settings": [
+    {
+      "thing": "neutral",
+      "value": "#2b2b2b",
+      "source": "dial"
+    },
+    {
+      "thing": "accent",
+      "value": "#D4F938",
+      "source": "dial"
+    },
+    {
+      "thing": "--color-background-body",
+      "value": "#f6f6f6",
+      "source": "token",
+      "mode": "light"
+    },
+    {
+      "thing": "font",
+      "value": "Instrument Serif",
+      "source": "dial",
+      "on": "heading"
+    },
+    {
+      "thing": "font",
+      "value": "inter",
+      "source": "dial",
+      "on": "body"
+    },
+    {
+      "thing": "background-color",
+      "value": "#333333",
+      "source": "property",
+      "on": "button",
+      "when": "variant:primary"
+    },
+    {
+      "thing": "color",
+      "value": "var(--color-on-dark)",
+      "source": "property",
+      "on": "button",
+      "when": "variant:primary",
+      "mode": "light"
+    },
+    {
+      "thing": "color",
+      "value": "var(--color-on-dark)",
+      "source": "property",
+      "on": "button",
+      "when": "variant:primary",
+      "mode": "dark"
+    }
+  ],
+  "lifted": [],
+  "palette": "566a55f8248fb3498e5baf27003652698c370f6adc53fed6922343b3f020378c"
+}
