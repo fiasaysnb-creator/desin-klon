@@ -5,6 +5,7 @@ import { Text } from '@astryxdesign/core/Text'
 
 const HomePage = lazy(() => import('./pages/HomePage'))
 const StyleClonePage = lazy(() => import('./pages/StyleClonePage'))
+const PostinganPage = lazy(() => import('./pages/PostinganPage'))
 const PoseSyncPage = lazy(() => import('./pages/PoseSyncPage'))
 const SceneSwapPage = lazy(() => import('./pages/SceneSwapPage'))
 const ImageReplacePage = lazy(() => import('./pages/ImageReplacePage'))
@@ -18,6 +19,7 @@ const NotFoundPage = lazy(() => import('./pages/NotFoundPage'))
 const PAGE_TITLES = {
   '/': 'Social Vibe Media',
   '/style-clone': 'Style Clone',
+  '/postingan': 'Postingan',
   '/pose-sync': 'Pose Sync',
   '/scene-swap': 'Scene Swap',
   '/image-replace': 'Image Replace',
@@ -78,6 +80,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/style-clone" element={<StyleClonePage />} />
+          <Route path="/postingan" element={<PostinganPage />} />
           <Route path="/pose-sync" element={<PoseSyncPage />} />
           <Route path="/scene-swap" element={<SceneSwapPage />} />
           <Route path="/image-replace" element={<ImageReplacePage />} />
