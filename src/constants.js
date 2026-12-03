@@ -93,4 +93,14 @@ export const TOOLS = [
     subtitle: 'Photobooth Brand Visual & Asset Studio',
     description: 'Pilih unit photobooth & background dari koleksi aset brand Anda, unggah foto klien, lalu generate prompt foto editorial photobooth.',
   },
+  {
+    id: '09',
+    title: 'Postingan',
+    category: '(AI POSTINGAN MULTI-HALAMAN PROMPT GENERATOR)',
+    link: '/postingan',
+    image: '/media/tool-carousel-studio.png',
+    isNew: true,
+    subtitle: 'AI Postingan Multi-Halaman Prompt Generator',
+    description: 'Buat rangkaian 5–6 desain postingan dari satu referensi gaya. Tempel konten lengkap atau isi per halaman, lalu sistem menghasilkan satu master prompt siap pakai.',
+  },
 ]
